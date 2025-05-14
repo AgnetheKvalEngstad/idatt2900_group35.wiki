@@ -9,10 +9,25 @@
 ## Frontend mappestruktur
 - **`frontend/`** - Rotmappen for frontend.
   - **`src`/** - Inneholder kildekode og ressurser.
-    - `App.tsx` - Hovedkomponenten for React-applikasjonen.
-    - `index.css` - Styling fil for applikasjonen.
-    - `main.tsx` - Hovedfil for kjøring av av applikasjonen.
+    - **`api/`** - Mappe for api-filer.
+      - `axios.ts` - Fil for axios instans.
+      - `bonusAPI.ts` - API-fil som håndterer henting av Bonus fra backend.
+      - `reasonAPI.ts` - API-fil som håndterer henting av Reason fra backend.
+      - `subtopicAPI.ts` - API-fil som håndterer henting av Subtopic fra backend.
+      - `taskAPI.ts` - API-fil som håndterer henting av Task fra backend.
+      - `topicAPI.ts` - API-fil som håndterer henting av Topic fra backend.
+      - `userAPI.ts` - API-fil som håndterer henting av User fra backend.
     - **`components/`** - Mappe for komponenter.
+        - **`dialogs/`** - Mappe for dialogkomponenter.
+          - `DeleteDialog.tsx` - 
+          - `HelpDialog.tsx` – 
+          - `TextSizeDialog.tsx` - 
+        - **`variants/`** - Mappe for variantkomponentene.
+          - `CompletedVariant.tsx` – 
+          - `InputVariant.tsx` – 
+          - `MultipleChoiceVariant.tsx` –
+          - `TextVariant.tsx` – 
+          - `TrueFalseVariant.tsx`- 
       - `ButtonGroup.tsx` - Komponent for navigasjonsknapper.
       - `Footer.tsx` - Komponent for applikasjonens footer.
       - `Header.tsx` - Komponent for applikasjonens header.
@@ -21,6 +36,7 @@
       - `TopicMenu.tsx` - Komponent på meny på temaside.
       - `TopicPageCard.tsx` - Komponent for kort på temaside.
     - **`hooks/`** - Mappe for egendefinerte React hooks
+      - `useBonuses.ts` - React hook for bonus innhold.
       - `useReason.ts` - React hook for reason innhold.
       - `useSubtopic.ts` - React hook for undertema innhold.
       - `useTask.ts` - React hook for oppgave innhold. 
@@ -31,17 +47,14 @@
       - `OnboardingPage.tsx` - Komponent for applikasjonens start side.
       - `ProfilePage.tsx` - Komponent for applikasjonens profilside.
       - `TopicPage.tsx` - Komponent for applikasjonens temaside.
-    - **`theme/`**
-      - `theme.ts`
-    - **`utils/`**
-      - `utils.ts`
-    - **`api/`**
-      - `reasonAPI.ts`
-      - `subtopicAPI.ts`
-      - `taskAPI.ts`
+    - **`theme/`** - Mappe for temafil.
+      - `theme.ts` - Temafil for MUI komponenter.
+    - **`utils/`** - Mappe for utils.
+      - `utils.ts` - Utils-fil med hjelpefunksjoner.
     - **`__tests__/`** - Mappe for enhetstestene.
       - **`components/`** - Mappe for tester av komponentene i applikasjonen.
         - **`dialogs/`** - Mappe for tester av dialogkomponentene.
+          - `DeleteDialog.test.tsx` - Testfil for DeleteDialog. 
           - `HelpDialog.test.tsx` – Testfil for HelpDialog.
           - `TextSizeDialog.test.tsx` - Testfil for TextSizeDialog.
         - **`variants/`** - Mappe for tester av variantkomponentene.
@@ -62,6 +75,10 @@
         - `Onboarding.test.tsx` - Testfil for onboarding siden.
         - `ProfilePage.test.tsx` - Testfil for profilsiden.
         - `TopicPage.test.tsx` - Testfil for temasiden.
+    - `App.tsx` - Hovedkomponenten for React-applikasjonen.
+    - `index.css` - Styling fil for applikasjonen.
+    - `main.tsx` - Hovedfil for kjøring av av applikasjonen.
+    - `vite-env.d.ts` - TypeScript deklarasjonsfil for Vite.
   - `.env` - Miljøvariabler som brukes i prosjektet.
   - `.gitignore` - Filer og mapper som skal ignoreres av Git.
   - `Readme.md` - Dokumentasjon om prosjektet.
