@@ -42,26 +42,26 @@
     - **`__tests__/`** - Mappe for enhetstestene.
       - **`components/`** - Mappe for tester av komponentene i applikasjonen.
         - **`dialogs/`** - Mappe for tester av dialogkomponentene.
-          - `HelpDialog.test.tsx` – Test for HelpDialog.
-          - `TextSizeDialog.test.tsx` - Test for TextSizeDialog.
+          - `HelpDialog.test.tsx` – Testfil for HelpDialog.
+          - `TextSizeDialog.test.tsx` - Testfil for TextSizeDialog.
         - **`variants/`** - Mappe for tester av variantkomponentene.
-          - `CompletedVariant.test.tsx` – 
-          - `InputVariant.test.tsx` – 
-          - `MultipleChoiceVariant.test.tsx` – 
-          - `TextVariant.test.tsx` – 
-          - `TrueFalseVariant.test.tsx`
-        - `ButtonGroup.test.tsx`
-        - `Footer.test.tsx`
-        - `Header.test.tsx`
-        - `ProgressBar.test.tsx`
-        - `TopicCard.test.tsx`
-        - `TopicMenu.test.tsx`
-        - `TopicPageCard.test.tsx`
+          - `CompletedVariant.test.tsx` – Testfil for CompletedVariant.
+          - `InputVariant.test.tsx` – Testfil for InputVariant.
+          - `MultipleChoiceVariant.test.tsx` – Testfil for MultipleChoiceVariant.
+          - `TextVariant.test.tsx` – Testfil for TextVariant.
+          - `TrueFalseVariant.test.tsx`- Testfil for TrueFalseVariant.
+        - `ButtonGroup.test.tsx` - Testfil for ButtonGroup.
+        - `Footer.test.tsx` - Testfil for Footer.
+        - `Header.test.tsx` - Testfil for Header.
+        - `ProgressBar.test.tsx` - Testfil for ProgressBar.
+        - `TopicCard.test.tsx` - Testfil for TopicCard.
+        - `TopicMenu.test.tsx` - Testfil for TopicMenu.
+        - `TopicPageCard.test.tsx` - Testfil for TopicPageCard.
       - **`pages/`** - Mappe for tester av sidene i applikasjonen.
-        - `Homepage.test.tsx` - Test for hjemmesiden.
-        - `Onboarding.test.tsx` - Test for onboarding siden.
-        - `ProfilePage.test.tsx` - Test for profilsiden.
-        - `TopicPage.test.tsx` - Test for temasiden.
+        - `Homepage.test.tsx` - Testfil for hjemmesiden.
+        - `Onboarding.test.tsx` - Testfil for onboarding siden.
+        - `ProfilePage.test.tsx` - Testfil for profilsiden.
+        - `TopicPage.test.tsx` - Testfil for temasiden.
   - `.env` - Miljøvariabler som brukes i prosjektet.
   - `.gitignore` - Filer og mapper som skal ignoreres av Git.
   - `Readme.md` - Dokumentasjon om prosjektet.
