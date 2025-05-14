@@ -19,16 +19,17 @@
       - `userAPI.ts` - API-fil som håndterer henting av User fra backend.
     - **`components/`** - Mappe for komponenter.
         - **`dialogs/`** - Mappe for dialogkomponenter.
-          - `DeleteDialog.tsx` - 
-          - `HelpDialog.tsx` – 
-          - `TextSizeDialog.tsx` - 
+          - `DeleteDialog.tsx` - Komponent for 'Slett mine data'-dialog.
+          - `HelpDialog.tsx` – Komponent for 'Hjelp'-dialog
+          - `TextSizeDialog.tsx` - Komponent for 'Større skrift'-dialog
         - **`variants/`** - Mappe for variantkomponentene.
-          - `CompletedVariant.tsx` – 
-          - `InputVariant.tsx` – 
-          - `MultipleChoiceVariant.tsx` –
-          - `TextVariant.tsx` – 
-          - `TrueFalseVariant.tsx`- 
-      - `ButtonGroup.tsx` - Komponent for navigasjonsknapper.
+          - `CompletedVariant.tsx` – Komponent for fullført kurs.
+          - `InputVariant.tsx` – Komponent for innskrivningsoppgaver.
+          - `MultipleChoiceVariant.tsx` – Komponent for flervalgsoppgaver.
+          - `TextVariant.tsx` – Komponent for temainformasjon.
+          - `TrueFalseVariant.tsx`- Komponent for sant/usant oppgaver.
+      - `BonusCard.tsx` - Komponent for bonuskort på profilside.
+      - `ButtonGroup.tsx` - Komponent for navigasjonsknapper på temaside.
       - `Footer.tsx` - Komponent for applikasjonens footer.
       - `Header.tsx` - Komponent for applikasjonens header.
       - `ProgressBar.tsx` - Komponent for progresjonsbarene på hjemmeside og temaside.
@@ -54,7 +55,6 @@
     - **`__tests__/`** - Mappe for enhetstestene.
       - **`components/`** - Mappe for tester av komponentene i applikasjonen.
         - **`dialogs/`** - Mappe for tester av dialogkomponentene.
-          - `DeleteDialog.test.tsx` - Testfil for DeleteDialog. 
           - `HelpDialog.test.tsx` – Testfil for HelpDialog.
           - `TextSizeDialog.test.tsx` - Testfil for TextSizeDialog.
         - **`variants/`** - Mappe for tester av variantkomponentene.
@@ -63,6 +63,7 @@
           - `MultipleChoiceVariant.test.tsx` – Testfil for MultipleChoiceVariant.
           - `TextVariant.test.tsx` – Testfil for TextVariant.
           - `TrueFalseVariant.test.tsx`- Testfil for TrueFalseVariant.
+        - `BonusCard.test.tsx` - Testfil for BonusCard.
         - `ButtonGroup.test.tsx` - Testfil for ButtonGroup.
         - `Footer.test.tsx` - Testfil for Footer.
         - `Header.test.tsx` - Testfil for Header.
@@ -84,11 +85,12 @@
   - `Readme.md` - Dokumentasjon om prosjektet.
   - `eslint.config.js` - Konfigurasjonsfil for kodekvalitet med ESLint.
   - `index.html` - Hoved HTML-fil for applikasjonen.
+  - `package-lock.json` - Låser avhengigheter for sikker installasjon.
   - `package.json` - Inneholder script, avhengigheter og annen metadata.
   - `tsconfig.app.json` - TypeScript-konfigurasjonsfil for applikasjonen.
   - `tsconfig.json` - Hovedkonfigurasjonsfil for TypeScript.
   - `tsconfig.node.json` - TypeScript-konfigurasjonsfil for Node-miljøet.
-  - `vite.config.ts` - Vite konfigurasjonsfil
+  - `vite.config.ts` - Vite konfigurasjonsfil.
 
 
 
