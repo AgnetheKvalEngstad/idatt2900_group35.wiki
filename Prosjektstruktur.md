@@ -1,8 +1,30 @@
 ## Frontend rammeverk
-
+- **React** - UI bibliotek
+- **Vite** - Byggeverktøy
+- **TypeScript** - Typet JavaScript
+- **React Router** - Navigasjon for React
+- **Vitest** - Testsystem
+- **Jest** - Test rammeverk
+- **Tailwind CSS** - CSS rammeverk
+- **MUI (Material UI)** - Komponentbibliotek
 ## Backend rammeverk
 
 ## Frontend biblioteker
+- `@mui/icons-material` - Material Design ikoner for MUI.
+- `@emotion/react` - Bibliotek for å skrive CSS direkte i TypeScript med React støtte.
+- `@emotion/styled` - Støtter å lage React komponenter med 'styled' variabel.
+- `@tailwindcss/vite` - Integrering av Tailwind CSS med Vite.
+- `@react-router/fs-routes` - Automatisk routing basert på filstruktur.
+- `axios` - For HTTP-forespørsler til API-er.
+- `react-cookie` - Bibliotek for håndtering av informasjonskapsler i React.
+- `react-confetti` - React-komponent som viser konfetti animasjon.
+- `react-dom` - Knyter React komponenter til DOM-en i nettleseren.
+- `react-router` - Håndterer routing og navigasjon.
+- `react-use` - Samling av ferdigdefinerte React-hooks.
+- `@testing-library/user-event` - Simulerer brukerinteraksjoner i tester.
+- `react-test-renderer` - Renderer React komponenter i tester.
+- `glob` - Finner filer basert på wildcards.
+- `inflight` - Hindrer at samme asynkrone funksjon kjøres flere ganger samtidig.
 
 ## Backend biblioteker
 
