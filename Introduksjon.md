@@ -1,4 +1,4 @@
-Dette dokumentet er skrevet i forbindelse med emnet IDATT2900 - Bacheloroppgave, og hensikten med dokumentet er å gi en oversikt over systemet som har blitt utarbeidet. Punktene dokumentet videre skal ta for seg er:
+_Dette siden er utarbeidet i forbindelse med emnet IDATT2900 - Bacheloroppgave, og hensikten med siden er å gi en oversikt over systemet som har blitt utviklet. Punktene som blir gjort rede for på wikien er:_
 
 **Arkitektur:** Oversikt over systemarkitekturen som beskriver de viktigste komponentene i systemet.
 
