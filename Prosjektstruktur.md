@@ -12,25 +12,25 @@
     - `App.tsx` - Hovedkomponenten for React-applikasjonen.
     - `index.css` - Styling fil for applikasjonen.
     - `main.tsx` - Hovedfil for kjøring av av applikasjonen.
-    - **`components/`**
-      - `ButtonGroup.tsx`
-      - `Footer.tsx`
-      - `Header.tsx`
-      - `ProgressBar.tsx`
-      - `TopicCard.tsx`
-      - `TopicMenu.tsx`
-      - `TopicPageCard.tsx`
-    - **`hooks/`**
-      - `useReason.ts`
-      - `useSubtopic.ts`
-      - `useTask.ts`
-      - `useTopics.ts`
-      - `useUser.ts`
-    - **`pages/`**
-      - `Homepage.tsx`
-      - `OnboardingPage.tsx`
-      - `ProfilePage.tsx`
-      - `TopicPage.tsx`
+    - **`components/`** - Mappe for komponenter.
+      - `ButtonGroup.tsx` - Komponent for navigasjonsknapper.
+      - `Footer.tsx` - Komponent for applikasjonens footer.
+      - `Header.tsx` - Komponent for applikasjonens header.
+      - `ProgressBar.tsx` - Komponent for progresjonsbarene på hjemmeside og temaside.
+      - `TopicCard.tsx` - Komponent for temakort på hjemmeside.
+      - `TopicMenu.tsx` - Komponent på meny på temaside.
+      - `TopicPageCard.tsx` - Komponent for kort på temaside.
+    - **`hooks/`** - Mappe for egendefinerte React hooks
+      - `useReason.ts` - React hook for reason innhold.
+      - `useSubtopic.ts` - React hook for undertema innhold.
+      - `useTask.ts` - React hook for oppgave innhold. 
+      - `useTopics.ts` - React hook tema innhold.
+      - `useUser.ts` - React hook for bruker innhold.
+    - **`pages/`** - Mappe for sider i applikasjonen.
+      - `Homepage.tsx` - Komponent for applikasjonens hjemmeside.
+      - `OnboardingPage.tsx` - Komponent for applikasjonens start side.
+      - `ProfilePage.tsx` - Komponent for applikasjonens profilside.
+      - `TopicPage.tsx` - Komponent for applikasjonens temaside.
     - **`theme/`**
       - `theme.ts`
     - **`utils/`**
