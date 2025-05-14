@@ -7,14 +7,17 @@
 ## Backend biblioteker
 
 ## Frontend mappestruktur
-- **`frontend/`**
-  - **`src`/**
-    - `App.tsx`
-    - `index.css`
-    - `main.tsx`
-    - **`__tests__/`**
-      - **`pages/`**
-        - `TopicPage.test.tsx`
+- **`frontend/`** - Rotmappen for frontend.
+  - **`src`/** - Inneholder kildekode og ressurser.
+    - `App.tsx` - Hovedkomponenten for React-applikasjonen.
+    - `index.css` - Styling fil for applikasjonen.
+    - `main.tsx` - Hovedfil for kjøring av av applikasjonen.
+    - **`__tests__/`** - Mappe for enhetstestene.
+      - **`pages/`** - Mappe for tester av sidene i applikasjonen.
+        - `Homepage.test.tsx` - Testkomponent for hjemmesiden.
+        - `Onboarding.test.tsx` - Testkomponent for onboarding siden.
+        - `ProfilePage.test.tsx` - Testkomponent for profilsiden.
+        - `TopicPage.test.tsx` - Testkomponent for temasiden.
     - **`components/`**
       - `ButtonGroup.tsx`
       - `Footer.tsx`
