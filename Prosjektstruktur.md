@@ -4,7 +4,6 @@
 - **TypeScript** - Typet JavaScript
 - **React Router** - Navigasjon for React
 - **Vitest** - Testsystem
-- **Jest** - Test rammeverk
 - **Tailwind CSS** - CSS rammeverk
 - **MUI (Material UI)** - Komponentbibliotek
 ## Backend rammeverk
