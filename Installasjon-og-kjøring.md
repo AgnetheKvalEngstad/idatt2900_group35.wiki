@@ -14,6 +14,7 @@ git clone https://github.com/AgnetheKvalEngstad/idatt2900_group35.git
 
 Gå til prosjektmappen og kjør:
 ```
+cd idatt2900_group35
 cd frontend
 npm install
 ```
