@@ -1,1 +1,27 @@
-TBD
+## Frontend: Kjøring og installering
+### Installering
+Klone kildekoden fra GitHub repoet
+
+Via SSH: 
+```
+git clone git@github.com:AgnetheKvalEngstad/idatt2900_group35.git
+```
+
+Via HTTPS: 
+```
+git clone https://github.com/AgnetheKvalEngstad/idatt2900_group35.git
+```
+
+Gå til prosjektmappen og kjør:
+```
+cd frontend
+npm install
+```
+### Kjøring av applikasjon
+Kjør i samme mappe i terminalen (etter `cd frontend`):
+```
+npm run dev
+```
+Deretter må man kjøre backend for å få tilgang til full funksjonalitet.
+
+## Backend: Kjøring og installering
