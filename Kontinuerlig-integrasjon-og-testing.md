@@ -4,7 +4,8 @@ I CI-prosessen kjøres tester automatisk ved endringer som pushes til `main` ell
 Pipeline som kjører frontend koden med Node.js, stegene som blant annet kjøres er 'install', 'build' og 'test':
 
 <img src="https://github.com/user-attachments/assets/77396969-739a-438b-bc39-c1b0f6bf24fd" alt="Testdekning frontend" height="280"/>
-<img src="https://github.com/user-attachments/assets/96932609-f4af-4c26-9963-ccd46aaa7089" alt="Testdekning frontend" height="280"/>
+<img src="https://github.com/user-attachments/assets/65b2177b-15d9-47a2-9a53-af334db5d18f" alt="Testdekning frontend" height="280"/>
+
 
 
 
