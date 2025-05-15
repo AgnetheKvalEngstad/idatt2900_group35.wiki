@@ -23,6 +23,6 @@ Kjør i samme mappe i terminalen (etter `cd frontend`):
 ```
 npm run dev
 ```
-Deretter må man kjøre backend for å få tilgang til full funksjonalitet.
+Trykk på lenken som vises, og deretter må man kjøre backend for å få tilgang til full funksjonalitet.
 
 ## Backend: Kjøring og installering
