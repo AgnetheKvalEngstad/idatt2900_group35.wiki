@@ -14,7 +14,7 @@ Pipeline som kjører frontend koden med Node.js, stegene som blant annet kjøres
 ### Frontend enhetstester med Vitest
 For testing av frontend koden ble det brukt enhetstester med Vitest. Vitest kjører testene raskt og støtter TypeScript.
 
-Testene kjøres med `npm test` og for å se testdekningen kjører man `npm coverage`. Under vises testdekningen på frontend:
+Testene kjøres med `npm test` og for å kjøre testene med testdekningen kjører man `npm coverage`. Under vises testdekningen på frontend:
 
 <img src="https://github.com/user-attachments/assets/e1dcd426-a740-4d67-858e-7e4c7f06dfc8" alt="Testdekning frontend" height="350"/>
 <img src="https://github.com/user-attachments/assets/64ee5f35-2962-42f9-8cff-7c6779bd4240" alt="Testdekning frontend 2" height="350"/>
