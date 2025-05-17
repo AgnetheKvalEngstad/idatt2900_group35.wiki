@@ -6,7 +6,10 @@ Pipeline som kjører frontend koden med Node.js, stegene som blant annet kjøres
 <img src="https://github.com/user-attachments/assets/77396969-739a-438b-bc39-c1b0f6bf24fd" alt="CI frontend" height="280"/>
 <img src="https://github.com/user-attachments/assets/65b2177b-15d9-47a2-9a53-af334db5d18f" alt="CI frontend steg" height="280"/>
 
+### .NET CI
+Pipeline som sjekker at .Net prosjekt builder. Brukes for backend.
 
+<img width="790" alt=".Net CI" src="https://github.com/user-attachments/assets/a7d7f452-ce45-4003-9626-182725f017d9" />
 
 
 ## Testing
