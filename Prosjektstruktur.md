@@ -7,6 +7,11 @@
 - **Tailwind CSS** - CSS rammeverk
 - **MUI (Material UI)** - Komponentbibliotek
 ## Backend rammeverk
+-**Swagger** - API dokumentasjon
+-**ASP.NET Core** - Bygger og kjører API ednepunktene
+-**Entity Framework Core** - Databasehåndtering og object-relational mapping
+-**PostgreSQL** - Database
+-**Docker** - Containerisering
 
 ## Frontend biblioteker
 - `@mui/icons-material` - Material Design ikoner for MUI.
@@ -26,6 +31,17 @@
 - `inflight` - Hindrer at samme asynkrone funksjon kjøres flere ganger samtidig.
 
 ## Backend biblioteker
+- `Microsoft.AspNetCore.*´ - Kjernebiblioteker for å bygge ASP.Net APIer og webapplikasjoner
+- `Microsoft.EntityFrameworkCore´ - ORM for håndtering av database
+- `Microsoft.EntityFrameworkCore.Design´ - Verktøy for håndtering av EF Core migarsjoner
+- `Microsoft.EntityFrameworkCore.Tools´- Kommandolinje verktøy for EF Core
+- `Npgsql.EntityFrameworkCore.PostgreSQL´- PostgreSQL støtte for EF Core.
+- `Swashbuckle.AspNetCore´- Generer swagger dokumentasjon for APIene
+- `Microsoft.Extensions.DependencyInjection` - håndterer avhengighetsinjeksjon
+- `Microsoft.Extensions.Configuration´- Håndtering av konfigurering for applikasjonen
+- `Microsoft.Extensions.Logging´- Loggingsrammeverk for ASP.Net Core
+- `System.Text.Json` - JSON serialisering og deserialisering
+- `Docker.DotNet´ - For containerisering
 
 ## Frontend mappestruktur
 - **`frontend/`** - Rotmappen for frontend.
