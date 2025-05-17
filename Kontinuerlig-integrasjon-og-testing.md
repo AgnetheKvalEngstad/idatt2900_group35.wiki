@@ -21,4 +21,8 @@ Testene kjøres med `npm test` og for å kjøre testene med testdekningen kjøre
 
 
 
-### Backend enhetstester med ...
+### Backend enhetstester med xUnit
+For testing av backend ble det brukt xUnit for å lage enhetstester. xUnit støtter .Net og har åpen kildekode.
+Enhetstestene for backend kan kjøres ved å først navigere inn i backend.Tests, deretter kjøre `dotnet test` .
+
+
