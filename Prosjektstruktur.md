@@ -190,7 +190,7 @@
   - `Dockerfile` - Dockerfil for å bygge backend containeren
   - `backend.csproj` - prosjektfil for backend
 
-- **`backend.Tests/`** - Rotmappen for backend tester
+- **`backend.Tests/`** - Mappen for backend tester
   - **`ControllersTests/`** - Mappe for kontroller tester
     - `BonusesControllerTests.cs` - Tester for Bonus kontroller
     - `ReasonsControllerTests.cs` - Tester for Reason kontroller
