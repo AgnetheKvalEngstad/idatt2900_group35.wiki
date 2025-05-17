@@ -31,17 +31,17 @@
 - `inflight` - Hindrer at samme asynkrone funksjon kjøres flere ganger samtidig.
 
 ## Backend biblioteker
-- `Microsoft.AspNetCore.*´ - Kjernebiblioteker for å bygge ASP.Net APIer og webapplikasjoner
-- `Microsoft.EntityFrameworkCore´ - ORM for håndtering av database
-- `Microsoft.EntityFrameworkCore.Design´ - Verktøy for håndtering av EF Core migarsjoner
-- `Microsoft.EntityFrameworkCore.Tools´- Kommandolinje verktøy for EF Core
-- `Npgsql.EntityFrameworkCore.PostgreSQL´- PostgreSQL støtte for EF Core.
-- `Swashbuckle.AspNetCore´- Generer swagger dokumentasjon for APIene
+- `Microsoft.AspNetCore.*` - Kjernebiblioteker for å bygge ASP.Net APIer og webapplikasjoner
+- `Microsoft.EntityFrameworkCore` - ORM for håndtering av database
+- `Microsoft.EntityFrameworkCore.Design` - Verktøy for håndtering av EF Core migarsjoner
+- `Microsoft.EntityFrameworkCore.Tools` - Kommandolinje verktøy for EF Core
+- `Npgsql.EntityFrameworkCore.PostgreSQL` - PostgreSQL støtte for EF Core.
+- `Swashbuckle.AspNetCore` - Generer swagger dokumentasjon for APIene
 - `Microsoft.Extensions.DependencyInjection` - håndterer avhengighetsinjeksjon
-- `Microsoft.Extensions.Configuration´- Håndtering av konfigurering for applikasjonen
-- `Microsoft.Extensions.Logging´- Loggingsrammeverk for ASP.Net Core
+- `Microsoft.Extensions.Configuration` - Håndtering av konfigurering for applikasjonen
+- `Microsoft.Extensions.Logging` - Loggingsrammeverk for ASP.Net Core
 - `System.Text.Json` - JSON serialisering og deserialisering
-- `Docker.DotNet´ - For containerisering
+- `Docker.DotNet` - Kommunikasjon med Docker fra .Net
 
 ## Frontend mappestruktur
 - **`frontend/`** - Rotmappen for frontend.
@@ -132,3 +132,77 @@
 
 
 ## Backend mappestruktur
+- **`backend/`** - Rotmappen for backend
+  - **`controllers/`** - Mappe for API kontrollere
+    - `BonusController.cs` - Kontroller for Bonus endepunktet
+    - `ReasonController.cs` - Kontroller for Reason endepunkt
+    - `SubtopicController.cs` - Kontroller for Subtopic endepunkt
+    - `TaskController.cs` - Kontroller for Task endepunkt
+    - `TopicController.cs` - Kontroller for Topic endepunkt
+    - `UserController.cs` - Kontroller for User endepunkt
+  - **`data/`** - Mappe for database relaterte filer
+    - `BackendDbContext.cs` - Databasekontekst for EF Core
+    - `BackendDbContextFactory.cs` - Lager BackendDbContext instanser
+  - **`dto/`** - Inneholder dataoverføringsobjekter
+    - `BonusDto.cs` - DTO for Bonus entitet
+    - `ReasonDto.cs` - DTO for Reason entitet
+    - `SubtopicDto.cs` - DTO for Subtopic entitet
+    - `TaskDto.cs` - DTO for Task entitet
+    - `TopicDto.cs` - DTO for Topic entitet
+    - `UserDto.cs` - DTO for User entitet
+    - `QuestionDto.cs` - DTO for Question entitet
+  - **`Migrations/`** - Inneholder nåværende og tidligere migrasjoner
+  - **`models/`** - Mappe for data modeller
+    - `Bonus.cs` - Modell for Bonus entiteten
+    - `Reason.cs` - Modell for Reason entiteten
+    - `Subtopic.cs` - Modell for Subtopic entiteten
+    - `Task.cs` - Modell for Task entiteten
+    - `TaskType.cs` - Modell for TaskType entiteten
+    - `Topic.cs` - Modell for Topic entiteten
+    - `User.cs` - Modell for User entiteten
+    - `Question.cs` - Modell for Question entiteten
+  - **`repositories/`** - Mappe for repository interface og implementasjon
+    - `IRepository.cs` - Generell repository interface
+    - `Repository.cs` - Generell repository implementasjon
+  - **`services/`** - Mappe for tjeneste interface og implementasjon
+    - `IBonusService.cs` - Interface for Bonus tjeneste
+    - `BonusService.cs` - Bonus tjeneste
+    - `IReasonService.cs` - Interface for Reason tjeneste
+    - `ReasonService.cs` - Reason tjeneste
+    - `ISubtopicService.cs` - Interface for Subtopic tjeneste
+    - `SubtopicService.cs` - Subtopic tjeneste
+    - `ITaskService.cs` - Interface for Task tjeneste
+    - `TaskService.cs` - Task tjeneste
+    - `ITopicService.cs` - Interface for Topic tjeneste
+    - `TopicService.cs` - Topic tjeneste
+    - `IUserService.cs` - Interface for User tjeneste
+    - `UserService.cs` - User tjeneste
+  - **`Properties/`** - Inneholder prosjektets egenskaper
+    - `launchSettings.json` - Konfigurasjon for applikasjonens oppstartsinnstillinger
+  - **`queries/`** - Inneholder spørre objekter.
+    - `IQueryObject.cs` - Interface for spørre objekter
+    - `TaskWithQuestionQuery.cs` - Spørring for å få Question koblet til Task
+    - `TopicWithDetails.cs` - Spørring for å få Subtopic, Task og Reason kolbet til Topic
+    - `UserWithTopicsQuery.cs` - Spørring for å få Topics koblet til User
+  - `Program.cs` - Inngangspunkt for backend applikasjonen
+  - `appsettings.json` - Konfigurasjonsfil for applikasjonsinnstillinger
+  - `appsettings.Development.json`- Konfigurasjonsfil for utviklingsinnstillinger
+  - `Dockerfile` - Dockerfil for å bygge backend containeren
+  - `backend.csproj` - prosjektfil for backend
+
+- **`backend.Tests/`** - Rotmappen for backend tester
+  - **`ControllersTests/`** - Mappe for kontroller tester
+    - `BonusesControllerTests.cs` - Tester for Bonus kontroller
+    - `ReasonsControllerTests.cs` - Tester for Reason kontroller
+    - `SubtopicsControllerTests.cs` - Tester for Subtopics kontroller
+    - `TaskControllerTests.cs` - Tester for Task kontroller
+    - `TopicControllerTests.cs` - Tester for Topics kontroller
+    - `UserControllerTests.cs` - Tester for User kontroller
+  - **`ServicesTests/`** - Mappe for tjenester tester
+    - `BonusServiceTests.cs` - Tester for Bonus tjeneste
+    - `ReasonServiceTests.cs` - Tester for Reason tjeneste
+    - `SubtopicServiceTests.cs` - Tester for Subtopic tjeneste
+    - `TaskServiceTests.cs` - Tester for Task tjeneste
+    - `TopicServiceTests.cs` - Tester for Topic tjeneste
+    - `UserServiceTests.cs`  Tester for User tjeneste
+  - **`backend.Tests.csproj`** - Prosjektfil for backend testene
