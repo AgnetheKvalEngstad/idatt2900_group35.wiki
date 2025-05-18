@@ -1,1 +1,2 @@
-TBD
+## Sikkerhetstiltak i applikasjonen
+Applikasjonen lagrer ingen personlig informasjon, som fjerner det umiddelbare behovet for innlogging og hashing av informasjon i databasen. Frontend bruker react og Material UI komponenter som er med å beskytte siden mot SQL-injections, cross site scripting og liknende. Ved videreutvikling vil implementere av mer sikkerhet på siden være nødvendig, siden i dagens løsning er porten som applikasjonen kjører på og API endepunktene ubeskyttet.
