@@ -1,4 +1,7 @@
-## Tabeller
+## Kort beskrivelse av databasen
+Denne databasen er bygd opp slik at brukere/ Users er knyttet til temaer/ topics. Hver bruker kan ha flere tema. Temaer er knyttet til seksjonene 'Hvordan'/ Subtopic, 'Hvorfor'/ Reason og oppgave/Task. Oppgave/Task seksjonen er videre koblet til spørsmål/Questions. Relasjonene mellom entitetene er gjort gjennom primær og fremmednøkler.
+
+## Databasemodell
 
 ### **User**
 - `Id` (PK): Unik id for brukeren
