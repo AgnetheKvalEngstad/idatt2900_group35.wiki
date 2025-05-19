@@ -16,6 +16,7 @@ For å kjøre applikasjonen i docker på Windows kjører man:
 cd idatt2900_group35
 docker-compose up --build
 ```
+Gå inn på http://localhost:5173
 
 ## Frontend: Kjøring og installering
 ### Installering
@@ -25,6 +26,8 @@ cd idatt2900_group35
 cd frontend
 npm install
 ```
+Gå inn på http://localhost:5173
+
 ### Kjøring av applikasjon
 Kjør i samme mappe i terminalen (etter `cd frontend`):
 ```
