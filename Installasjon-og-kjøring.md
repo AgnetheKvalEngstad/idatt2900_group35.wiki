@@ -43,5 +43,5 @@ For å starte backend programmet gå til prosjektmappen og kjør
 ```
 cd idatt2900_group35
 cd backend
-dotnet run --project backend --launch-profile "https"
+dotnet run --project backend --launch-profile "http"
 ```
