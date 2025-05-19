@@ -43,6 +43,7 @@
 - `DELETE /{id}`: Sletter en spesifikk bruker
 
 ## API endepunktene som vises i swagger
-<img width="720" alt="Swagger del 1" src="https://github.com/user-attachments/assets/0e53c2f6-2a66-41ca-b962-c6342709b9e5" />
+<img width="640" alt="Swagger del 1" src="https://github.com/user-attachments/assets/0e53c2f6-2a66-41ca-b962-c6342709b9e5" />
 
-<img width="720" alt="Swagger del 2" src="https://github.com/user-attachments/assets/c80c1854-e98b-4821-82ae-1c3dbbc82240" />
+<img width="640" alt="Swagger del 2" src="https://github.com/user-attachments/assets/c80c1854-e98b-4821-82ae-1c3dbbc82240" />
+
