@@ -7,11 +7,11 @@
 - **Tailwind CSS** - CSS rammeverk
 - **MUI (Material UI)** - Komponentbibliotek
 ## Backend rammeverk
--**Swagger** - API dokumentasjon
--**ASP.NET Core** - Bygger og kjører API ednepunktene
--**Entity Framework Core** - Databasehåndtering og object-relational mapping
--**PostgreSQL** - Database
--**Docker** - Containerisering
+- **Swagger** - API dokumentasjon
+- **ASP.NET Core** - Bygger og kjører API ednepunktene
+- **Entity Framework Core** - Databasehåndtering og object-relational mapping
+- **PostgreSQL** - Database
+- **Docker** - Containerisering
 
 ## Frontend biblioteker
 - `@mui/icons-material` - Material Design ikoner for MUI.
