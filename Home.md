@@ -9,7 +9,7 @@ _Dette siden er utarbeidet i forbindelse med emnet IDATT2900 - Bacheloroppgave, 
 
 [**Databasemodell:**](https://github.com/AgnetheKvalEngstad/idatt2900_group35/wiki/Databasemodell) Overordnet databasemodell for prosjektets databaseløsning.
 
-[**Server-tjenester:**](https://github.com/AgnetheKvalEngstad/idatt2900_group35/wiki/Server%E2%80%90tjenester) Oversikt over hvilke tjenester serveren har brukt.
+[**Server-tjenester:**](https://github.com/AgnetheKvalEngstad/idatt2900_group35/wiki/Server%E2%80%90tjenester) Oversikt over hvilke tjenester serveren tilbyr til frontend.
 
 [**Sikkerhet:**](https://github.com/AgnetheKvalEngstad/idatt2900_group35/wiki/Sikkerhet) Oversikt over hvordan sikkerhet har blitt håndtert i løsningen.
 
