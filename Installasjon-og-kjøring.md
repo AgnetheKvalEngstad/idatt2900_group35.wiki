@@ -10,6 +10,13 @@ Via HTTPS:
 ```
 git clone https://github.com/AgnetheKvalEngstad/idatt2900_group35.git
 ```
+## Docker
+For å kjøre applikasjonen i docker på Windows kjører man:
+```
+cd idatt2900_group35
+docker-compose up --build
+```
+
 ## Frontend: Kjøring og installering
 ### Installering
 Gå til prosjektmappen og kjør:
